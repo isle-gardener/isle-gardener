@@ -4,12 +4,12 @@
       <a href="https://github-stats-extended.vercel.app/api?username=isle-gardener">
         <picture>
           <source
-            srcset="https://github-stats-extended.vercel.app/api?username=isle-gardener&theme=gruvbox&bg_color=000000&hide_border=true&show_icons=true&rank_icon=github"
+            srcset="https://github-stats-extended.vercel.app/api?username=isle-gardener&hide=contribs&theme=gruvbox&bg_color=000000&hide_border=true&show_icons=true&rank_icon=github"
             media="(prefers-color-scheme: dark)"
           />
           <img
             height="200"
-            src="https://github-stats-extended.vercel.app/api?username=isle-gardener&theme=gruvbox_light&bg_color=ffffff&hide_border=true&show_icons=true&rank_icon=github&hide_border=true"
+            src="https://github-stats-extended.vercel.app/api?username=isle-gardener&hide=contribs&theme=gruvbox_light&bg_color=ffffff&hide_border=true&show_icons=true&rank_icon=github&hide_border=true"
             alt="GitHub Stats"
           />
         </picture>
