@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="monospace">
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<rect x="224.0" y="129.0" width="352.0" height="72.0" rx="4" fill="#b57614" fill-opacity="0.12" stroke="#b57614" stroke-opacity="0.3"/>
+<text x="400.0" y="165.0" font-size="56.0" textLength="336.0" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#b57614">typescript</text>
+<rect x="251.0" y="72.7" width="214.9" height="49.1" rx="4" fill="#427b58" fill-opacity="0.12" stroke="#427b58" stroke-opacity="0.3"/>
+<text x="358.4" y="97.2" font-size="33.1" textLength="198.9" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#427b58">dockerfile</text>
+<rect x="385.6" y="209.6" width="155.2" height="49.1" rx="4" fill="#af3a03" fill-opacity="0.12" stroke="#af3a03" stroke-opacity="0.3"/>
+<text x="463.2" y="234.2" font-size="33.1" textLength="139.2" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#af3a03">esbuild</text>
+<rect x="324.2" y="207.3" width="55.1" height="37.7" rx="4" fill="#b57614" fill-opacity="0.12" stroke="#b57614" stroke-opacity="0.3"/>
+<text x="351.7" y="226.2" font-size="21.7" textLength="39.1" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#b57614">css</text>
+<rect x="476.3" y="85.2" width="68.1" height="37.7" rx="4" fill="#427b58" fill-opacity="0.12" stroke="#427b58" stroke-opacity="0.3"/>
+<text x="510.3" y="104.1" font-size="21.7" textLength="52.1" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#427b58">html</text>
+<rect x="163.1" y="221.3" width="146.3" height="37.7" rx="4" fill="#af3a03" fill-opacity="0.12" stroke="#af3a03" stroke-opacity="0.3"/>
+<text x="236.2" y="240.1" font-size="21.7" textLength="130.3" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#af3a03">javascript</text>
+<rect x="352.9" y="265.2" width="102.4" height="32.0" rx="4" fill="#b57614" fill-opacity="0.12" stroke="#b57614" stroke-opacity="0.3"/>
+<text x="404.1" y="281.2" font-size="16.0" textLength="86.4" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#b57614">ai-agents</text>
+<rect x="282.5" y="31.1" width="121.6" height="32.0" rx="4" fill="#427b58" fill-opacity="0.12" stroke="#427b58" stroke-opacity="0.3"/>
+<text x="343.3" y="47.1" font-size="16.0" textLength="105.6" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#427b58">boilerplate</text>
+<rect x="422.9" y="26.9" width="169.6" height="32.0" rx="4" fill="#af3a03" fill-opacity="0.12" stroke="#af3a03" stroke-opacity="0.3"/>
+<text x="507.7" y="42.9" font-size="16.0" textLength="153.6" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#af3a03">chrome-extension</text>
+<rect x="553.2" y="88.5" width="236.8" height="32.0" rx="4" fill="#b57614" fill-opacity="0.12" stroke="#b57614" stroke-opacity="0.3"/>
+<text x="671.6" y="104.5" font-size="16.0" textLength="220.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#b57614">content-security-policy</text>
+<rect x="552.7" y="208.8" width="44.8" height="32.0" rx="4" fill="#427b58" fill-opacity="0.12" stroke="#427b58" stroke-opacity="0.3"/>
+<text x="575.1" y="224.8" font-size="16.0" textLength="28.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#427b58">csp</text>
+<rect x="583.1" y="146.9" width="131.2" height="32.0" rx="4" fill="#af3a03" fill-opacity="0.12" stroke="#af3a03" stroke-opacity="0.3"/>
+<text x="648.7" y="162.9" font-size="16.0" textLength="115.2" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#af3a03">devcontainer</text>
+<rect x="272.9" y="268.5" width="73.6" height="32.0" rx="4" fill="#b57614" fill-opacity="0.12" stroke="#b57614" stroke-opacity="0.3"/>
+<text x="309.7" y="284.5" font-size="16.0" textLength="57.6" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#b57614">docker</text>
+<rect x="464.3" y="265.8" width="150.4" height="32.0" rx="4" fill="#427b58" fill-opacity="0.12" stroke="#427b58" stroke-opacity="0.3"/>
+<text x="539.5" y="281.8" font-size="16.0" textLength="134.4" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#427b58">google-ai-mode</text>
+<rect x="87.6" y="171.5" width="112.0" height="32.0" rx="4" fill="#af3a03" fill-opacity="0.12" stroke="#af3a03" stroke-opacity="0.3"/>
+<text x="143.6" y="187.5" font-size="16.0" textLength="96.0" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#af3a03">guardrails</text>
+<rect x="178.8" y="90.3" width="64.0" height="32.0" rx="4" fill="#b57614" fill-opacity="0.12" stroke="#b57614" stroke-opacity="0.3"/>
+<text x="210.8" y="106.3" font-size="16.0" textLength="48.0" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#b57614">infra</text>
+<rect x="141.5" y="132.3" width="44.8" height="32.0" rx="4" fill="#427b58" fill-opacity="0.12" stroke="#427b58" stroke-opacity="0.3"/>
+<text x="163.9" y="148.3" font-size="16.0" textLength="28.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#427b58">lit</text>
+<rect x="48.4" y="266.3" width="208.0" height="32.0" rx="4" fill="#af3a03" fill-opacity="0.12" stroke="#af3a03" stroke-opacity="0.3"/>
+<text x="152.4" y="282.3" font-size="16.0" textLength="192.0" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#af3a03">lit-agent-guardrails</text>
+<rect x="114.0" y="51.9" width="121.6" height="32.0" rx="4" fill="#b57614" fill-opacity="0.12" stroke="#b57614" stroke-opacity="0.3"/>
+<text x="174.8" y="67.9" font-size="16.0" textLength="105.6" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#b57614">manifest-v3</text>
+<rect x="613.8" y="194.0" width="92.8" height="32.0" rx="4" fill="#427b58" fill-opacity="0.12" stroke="#427b58" stroke-opacity="0.3"/>
+<text x="660.2" y="210.0" font-size="16.0" textLength="76.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle" dominant-baseline="central" fill="#427b58">markdown</text>
+</svg>
