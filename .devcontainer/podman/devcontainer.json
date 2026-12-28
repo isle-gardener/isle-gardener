@@ -1,0 +1,10 @@
+{
+  "name": "wordcloud (Podman)",
+  "build": { "dockerfile": "../Dockerfile" },
+  "remoteUser": "dev",
+  "runArgs": ["--userns=keep-id:uid=1000,gid=1000"],
+  "containerEnv": { "HOME": "/home/dev" },
+  "customizations": {
+    "vscode": { "extensions": ["golang.go"] }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "wordcloud (Docker)",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "dev",
+  "customizations": {
+    "vscode": { "extensions": ["golang.go"] }
+  }
+}
