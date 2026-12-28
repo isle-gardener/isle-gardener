@@ -1,0 +1,33 @@
+name: wordcloud
+on:
+  schedule:
+    - cron: "0 0 * * 1" # 週一 08:00（台灣）
+  workflow_dispatch:
+permissions: {}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+      - run: go run .
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add wordcloud.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c bot/wordcloud
+          git commit -m "chore: update wordcloud"
+          git push -f origin bot/wordcloud
+          if [ "$(gh pr list --head bot/wordcloud --json number -q length)" = "0" ]; then
+            gh pr create --fill --head bot/wordcloud
+          fi
